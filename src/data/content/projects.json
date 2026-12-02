@@ -20013,6 +20013,26 @@
     "lastUpdated": "2026-03-02"
   },
   {
+    "slug": "castellan",
+    "name": "Castellan",
+    "type": "application",
+    "icon": "application-icon-white.svg",
+    "categories": [
+      "ai",
+      "utils-tools"
+    ],
+    "publisher": "The Nexus",
+    "compatibility": "yes",
+    "emulationType": "native",
+    "link": "https://apps.microsoft.com/detail/xpdp93z557hvjw",
+    "validation": [
+      "developer"
+    ],
+    "lastUpdated": "2026-12-02",
+    "notes": "",
+    "shouldShowNotes": false
+  },
+  {
     "slug": "castle-crashers",
     "name": "Castle Crashers",
     "type": "game",
@@ -55269,6 +55289,26 @@
       "qualcomm"
     ],
     "lastUpdated": "2026-03-02"
+  },
+  {
+    "slug": "heiward",
+    "name": "Heiward",
+    "type": "application",
+    "icon": "application-icon-white.svg",
+    "categories": [
+      "photo",
+      "utils-tools"
+    ],
+    "publisher": "The Nexus",
+    "compatibility": "yes",
+    "emulationType": "native",
+    "link": "https://apps.microsoft.com/detail/9nx5k0l4cw3d",
+    "validation": [
+      "developer"
+    ],
+    "lastUpdated": "2026-12-02",
+    "notes": "",
+    "shouldShowNotes": false
   },
   {
     "slug": "helix",
