@@ -97473,16 +97473,19 @@
     "type": "game",
     "icon": "gaming-icon-white.svg",
     "categories": [
-      "unknown"
+      "actionandadventure"
     ],
-    "publisher": "",
+    "publisher": "The Indie Stone",
     "compatibility": "yes",
     "emulationType": "emulation",
+    "compatibilityDetails": "Build 42 (tested 42.23.0, Steam): out of the box the world renders corrupted (sprite sheets, black areas, checkerboards) and the game can freeze at \"Press to play\". Runs without corruption using Mesa's zink OpenGL driver; see notes.",
+    "link": "https://store.steampowered.com/app/108600/",
     "validation": [
-      "qualcomm"
+      "community"
     ],
-    "lastUpdated": "2024-04-01",
-    "shouldShowNotes": false
+    "lastUpdated": "2026-12-14",
+    "notes": "Tested on a Surface Laptop 7 (Snapdragon X Elite X1E80100, Adreno X1-85, driver 31.0.178.0), Windows 11 build 26300, Project Zomboid build 42.23.0 from Steam, running under x64 emulation.\n\nCause: Windows runs the game's OpenGL through Direct3D 12 (OpenGLOn12). On that path, texture creation fails at about 4 GB of graphics memory, and Project Zomboid needs more than that while it loads the world.\n\nFix, found by u/SenatorOfBiscuits (https://www.reddit.com/r/projectzomboid/comments/1yas0y2/instructions_for_arm64_users_snapdragon_win11/):\n1. Copy opengl32.dll and libgallium_wgl.dll from the x64 folder of a mesa-dist-win release (https://github.com/pal1000/mesa-dist-win, tested with 26.3.1) into the Project Zomboid folder.\n2. Set the game's Steam launch options to: cmd /c \"set GALLIUM_DRIVER=zink&& set mesa_glthread=true&& %command%\"\nThe game then draws through Qualcomm's own Vulkan driver. A script that automates both steps, with hash-checked downloads and an uninstall: https://github.com/trianglesquares/project-zomboid-snapdragon\n\nThe first few minutes of each session stutter while shaders compile; it settles as you play. Set the two variables only in the launch options, not as user or system environment variables, because they change every OpenGL program.",
+    "shouldShowNotes": true
   },
   {
     "slug": "projectbrew",
