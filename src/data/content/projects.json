@@ -125076,6 +125076,26 @@
     "shouldShowNotes": false
   },
   {
+    "slug": "tridrake",
+    "name": "TriDrake",
+    "type": "application",
+    "icon": "TriDrake.svg",
+    "categories": [
+      "ai"
+    ],
+    "publisher": "Kyle Z",
+    "compatibility": "yes",
+    "emulationType": "native",
+    "versionFrom": "0.1.0",
+    "link": "https://github.com/kylezhu88/TriDrake",
+    "validation": [
+      "developer"
+    ],
+    "lastUpdated": "2026-12-30",
+    "notes": "Open-source inference engine for running Qwen4-35B-A3B locally using the NPU, GPU and CPU together. Supports up to 512K context, browser-based chat and coding assistants. Tested on Snapdragon X2 Elite Extreme with 48 GB RAM.",
+    "shouldShowNotes": true
+  },
+  {
     "slug": "trigonometry",
     "name": "Trigonometry",
     "type": "application",
