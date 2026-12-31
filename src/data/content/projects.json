@@ -53227,6 +53227,26 @@
     "shouldShowNotes": false
   },
   {
+    "slug": "gujian2",
+    "name": "GuJian 2",
+    "type": "game",
+    "icon": "gaming-icon-white.svg",
+    "categories": [
+      "roleplaying"
+    ],
+    "publisher": "Aurogon",
+    "compatibility": "yes",
+    "emulationType": "emulation",
+    "versionFrom": "1.5.2.0",
+    "link": "https://store.steampowered.com/app/570770/GuJian2/",
+    "validation": [
+      "community"
+    ],
+    "lastUpdated": "2027-01-01",
+    "notes": "Steam version (App ID 570770, v1.5.2.0) runs under x86 emulation on Snapdragon X2 Elite Extreme / Adreno X2-90 (Windows 11 build 26320) with a community D3D9On12 compatibility shim. Out of the box the D3D9On12 fixed-function path renders indoor scenes mostly black and corrupts alpha-tested statue edges; enabling the existing D3D9On12 AnythingTimes0Equals0 flag for pixel + vertex shaders fixes those. Lowering in-game Environment Occlusion/SSAO from Ultra to Medium also restores the missing teahouse stage screens. Verified fix and before/after screenshots: https://github.com/yeweimei/d3d9on12-compat (v1.0.0). Upstream request for an official per-game app-compat entry: https://github.com/microsoft/D3D9On12/issues/123",
+    "shouldShowNotes": true
+  },
+  {
     "slug": "gunbuildercustomguns",
     "name": "Gun Builder Custom Guns",
     "type": "application",
